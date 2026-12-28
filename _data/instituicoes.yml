@@ -1,0 +1,19 @@
+# Instituições e apoio, na ordem em que aparecem no site.
+- nome: UFRGS
+  link: https://www.ufrgs.br/
+  texto: { pt: Universidade Federal do Rio Grande do Sul. Instituição da equipe., en: Federal University of Rio Grande do Sul. Home institution of the team. }
+- nome: UNIPAMPA
+  link: https://unipampa.edu.br/
+  texto: { pt: Universidade Federal do Pampa. Instituição da equipe., en: Federal University of Pampa. Home institution of the team. }
+- nome: FAPERGS
+  link: https://fapergs.rs.gov.br/
+  texto: { pt: Fundação de Amparo à Pesquisa do Estado do Rio Grande do Sul. Financia o IA-SAVA e apoiou o Aedes Detector Lab., en: Rio Grande do Sul State Research Foundation. Funds IA-SAVA and supported Aedes Detector Lab. }
+- nome: CNPq
+  link: https://www.gov.br/cnpq/pt-br
+  texto: { pt: Conselho Nacional de Desenvolvimento Científico e Tecnológico. Financia a iniciação científica e apoiou o artigo do SEMISH 2025., en: National Council for Scientific and Technological Development. Funds undergraduate research and supported the SEMISH 2025 paper. }
+- nome: CAPES
+  link: https://www.gov.br/capes/pt-br
+  texto: { pt: Coordenação de Aperfeiçoamento de Pessoal de Nível Superior., en: Coordination for the Improvement of Higher Education Personnel. }
+- nome: CIARS
+  link: https://www.ufrgs.br/ciars/
+  texto: { pt: Centro de Inteligência Artificial Aplicada à Saúde., en: Centre for Artificial Intelligence Applied to Health. }

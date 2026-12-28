@@ -21,6 +21,7 @@ Edite os arquivos pelo site do GitHub. As páginas em português e inglês são 
 | Orientações | `_data/formacao.yml` |
 | Notícias | `_data/noticias.yml` |
 | Vídeos | `_data/videos.yml` |
+| Instituições e apoio | `_data/instituicoes.yml` |
 | Demais textos | `_data/textos/pt.yml` e `_data/textos/en.yml` |
 
 Para adicionar uma pessoa, copie este bloco para o fim de `_data/equipe.yml`:

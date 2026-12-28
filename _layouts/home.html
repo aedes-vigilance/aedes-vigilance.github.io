@@ -96,6 +96,11 @@
   <h3 class="sub">{{ x.equipe.colaboradores }}</h3>
   <ul class="pessoas">{% for p in outros %}<li><strong>{% if p.link %}<a href="{{ p.link }}">{{ p.nome }}</a>{% else %}{{ p.nome }}{% endif %}</strong><span>{{ p.instituicao }}{% if p.papel %}{% if p.instituicao %}, {% endif %}{{ p.papel[l] }}{% endif %}</span></li>{% endfor %}</ul>
 </section>
+
+<section class="band" id="apoio">
+  <h2>{{ x.apoio }}</h2>
+  <div class="pares">{% for i in site.data.instituicoes %}<div><h3><a href="{{ i.link }}">{{ i.nome }}</a></h3><p>{{ i.texto[l] }}</p></div>{% endfor %}</div>
+</section>
 </main>
 
 <footer class="band escuro">

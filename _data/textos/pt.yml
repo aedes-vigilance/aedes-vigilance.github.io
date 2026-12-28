@@ -2,7 +2,7 @@ html: pt-BR
 titulo_pagina: "Aedes Vigilance: inteligência artificial para vigilância de arboviroses"
 descricao: Iniciativa de pesquisa da UFRGS e da UNIPAMPA que usa inteligência artificial para prever surtos de dengue, zika e chikungunya, apoiar o diagnóstico e identificar o Aedes aegypti pelo som.
 pular: Pular para o conteúdo
-menu: { projeto: Projeto, resultados: Resultados, ferramentas: Ferramentas, trajetoria: Trajetória, publicacoes: Publicações, formacao: Formação, noticias: Notícias, equipe: Equipe }
+menu: { projeto: Projeto, resultados: Resultados, ferramentas: Ferramentas, trajetoria: Trajetória, publicacoes: Publicações, formacao: Formação, noticias: Notícias, equipe: Equipe, apoio: Apoio }
 hero:
   titulo: Inteligência artificial para antecipar a dengue, a zika e a chikungunya
   texto: O Aedes Vigilance começou ensinando redes neurais a reconhecer o mosquito Aedes aegypti pelo som das asas. Hoje, com o projeto IA-SAVA, também trabalha para prever surtos e apoiar o diagnóstico precoce.
@@ -53,5 +53,6 @@ publicacoes: { titulo: Publicações, pre: Versão aberta }
 formacao: { titulo: Formação de pessoas, orientacao: Orientação, ver: Ver o trabalho }
 noticias: { titulo: Na imprensa, videos: Vídeos, artigos: Reportagens }
 equipe: { titulo: Equipe, integrantes: Integrantes do IA-SAVA, colaboradores: "Autores, estudantes e colaboradores" }
+apoio: Instituições e apoio
 meses: [jan, fev, mar, abr, mai, jun, jul, ago, set, out, nov, dez]
 rodape: { fin: Financiamento do IA-SAVA, fint: "Fundação de Amparo à Pesquisa do Estado do Rio Grande do Sul (FAPERGS), edital PqG 2025, processo 25/2551-0002826-4.", inst: Instituições, instt: "Universidade Federal do Rio Grande do Sul (UFRGS) e Universidade Federal do Pampa (UNIPAMPA)." , nome: "Inteligência artificial para vigilância de arboviroses e do Aedes aegypti." }

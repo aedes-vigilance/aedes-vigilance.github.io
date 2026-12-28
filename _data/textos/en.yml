@@ -2,7 +2,7 @@ html: en
 titulo_pagina: "Aedes Vigilance: artificial intelligence for arbovirus surveillance"
 descricao: Research initiative at UFRGS and UNIPAMPA using artificial intelligence to forecast dengue, Zika and chikungunya outbreaks, support diagnosis and identify Aedes aegypti by sound.
 pular: Skip to content
-menu: { projeto: Project, resultados: Results, ferramentas: Tools, trajetoria: Timeline, publicacoes: Publications, formacao: Training, noticias: News, equipe: Team }
+menu: { projeto: Project, resultados: Results, ferramentas: Tools, trajetoria: Timeline, publicacoes: Publications, formacao: Training, noticias: News, equipe: Team, apoio: Support }
 hero:
   titulo: Artificial intelligence to get ahead of dengue, Zika and chikungunya
   texto: Aedes Vigilance began by teaching neural networks to recognise the Aedes aegypti mosquito by the sound of its wings. Today, through the IA-SAVA project, it also works to forecast outbreaks and support early diagnosis.
@@ -53,5 +53,6 @@ publicacoes: { titulo: Publications, pre: Open version }
 formacao: { titulo: Training, orientacao: Supervision, ver: See the work }
 noticias: { titulo: In the press, videos: Videos, artigos: Articles (in Portuguese) }
 equipe: { titulo: Team, integrantes: IA-SAVA members, colaboradores: "Authors, students and collaborators" }
+apoio: Institutions and support
 meses: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
 rodape: { fin: IA-SAVA funding, fint: "Rio Grande do Sul State Research Foundation (FAPERGS), PqG 2025 call, grant 25/2551-0002826-4.", inst: Institutions, instt: "Federal University of Rio Grande do Sul (UFRGS) and Federal University of Pampa (UNIPAMPA)." , nome: "Artificial intelligence for the surveillance of arboviruses and Aedes aegypti." }
