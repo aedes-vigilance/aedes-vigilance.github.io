@@ -1,0 +1,57 @@
+html: en
+titulo_pagina: "Aedes Vigilance: artificial intelligence for arbovirus surveillance"
+descricao: Research initiative at UFRGS and UNIPAMPA using artificial intelligence to forecast dengue, Zika and chikungunya outbreaks, support diagnosis and identify Aedes aegypti by sound.
+pular: Skip to content
+menu: { projeto: Project, resultados: Results, ferramentas: Tools, trajetoria: Timeline, publicacoes: Publications, formacao: Training, noticias: News, equipe: Team }
+hero:
+  titulo: Artificial intelligence to get ahead of dengue, Zika and chikungunya
+  texto: Aedes Vigilance began by teaching neural networks to recognise the Aedes aegypti mosquito by the sound of its wings. Today, through the IA-SAVA project, it also works to forecast outbreaks and support early diagnosis.
+  b1: About the current project
+  b2: See publications
+  figura: Illustration of an Aedes aegypti over the spectrogram of its buzz
+  legenda: "Illustration: wing sound becomes an image that the neural network learns to recognise."
+projeto:
+  titulo: "IA-SAVA, the current project"
+  texto: Started in 2026, IA-SAVA extends Aedes Vigilance on three fronts. Arboviruses affect millions of people every year. Outbreaks are hard to forecast because climate, environment, demographics and behaviour interact, and the data sit in separate databases. The project tests the hypothesis that integrating these sources with modern AI techniques allows risk to be assessed more accurately and action to be taken sooner.
+  frentes:
+    - { t: Forecasting outbreaks, d: "Climate, demographic, mobility and epidemiological data feed models such as graph neural networks (GNNs), which represent how disease spreads through space and time." }
+    - { t: Anticipating severe cases, d: "Clinical data analysis aims to improve early diagnosis and prognosis, identifying patients at higher risk of severe illness." }
+    - { t: Listening for the mosquito, d: "Deep neural networks analyse audio to identify Aedes aegypti automatically and extend vector monitoring." }
+  objetivo: The final goal is an integrated system that combines the predictive models with interactive visualisation, to support epidemiological surveillance and public health decisions.
+  completo: Read the full IA-SAVA description
+  descricao:
+    - Arboviruses such as dengue, Zika and chikungunya are among the main public health challenges in tropical regions, affecting millions of people each year with significant social and economic impact. Forecasting and managing outbreaks remains complex because climatic, environmental, demographic and social factors interact, and because heterogeneous databases are hard to integrate.
+    - The IA-SAVA project (Artificial Intelligence Applied to Advanced Solutions for Arbovirus Surveillance) proposes developing Artificial Intelligence (AI) methods to improve the surveillance and prediction of urban arboviruses. It will integrate heterogeneous climatic, demographic, mobility and epidemiological data and apply advanced techniques such as graph neural networks (GNNs) to model the complex spatial, temporal and structural relationships involved in the spread of disease.
+    - Beyond outbreak surveillance and prediction, the project will investigate the potential of AI in analysing clinical data to improve early diagnosis and prognosis of individual cases, identifying patients at higher risk of severe illness. It will also use deep neural networks for acoustic analysis and automated identification of the Aedes aegypti mosquito, extending the capacity for vector monitoring.
+    - The final goal is an integrated system that combines high-accuracy predictive models (geotemporal for outbreaks and clinical for individuals) with interactive visualisation tools, to support epidemiological surveillance and inform strategic public health decisions. The central hypothesis is that integrating multiple data sources in a robust pipeline, together with modern AI techniques, will allow a broader and more accurate risk analysis, leading to more timely and effective interventions.
+    - Building on evidence of AI's success in predicting outbreaks and other infectious diseases, IA-SAVA seeks to help transform the monitoring and control of arboviruses, offering predictive tools that can save lives, reduce costs and make public health policy more efficient.
+resultados:
+  titulo: What we know so far about listening for the mosquito
+  texto: Acoustic detection is the front with the most published results. Each study used its own data and conditions, so the figures below cannot be compared with one another.
+  itens:
+    - { n: "96.82%", t: "sensitivity: share of Aedes aegypti recordings detected by the network ensemble, at the cost of more false alarms", f: "Fernandes et al., 2021", doi: 10.1016/j.compbiomed.2020.104152 }
+    - { n: "320 ms", t: "on average to classify audio on the phone itself, on two Android devices", f: "Paim et al., 2024", doi: 10.1016/j.bspc.2024.106342 }
+    - { n: "> 88%", t: "accuracy and F1 in all five architectures compared, with the simpler ones holding their own", f: "Paim et al., 2025", doi: 10.5753/semish.2025.6555 }
+    - { n: "42 ms", t: "latency with MQTT and 50 sensors on an emulated network, against 188 ms for CoAP and 220 ms for HTTP", f: "Rodrigues and Mansilha, 2026", doi: 10.5753/errc.2026.36483 }
+  nota: The phone prototype was tested in a laboratory, with mosquitoes in a cage and the device held near it. Use in real environments still has to be evaluated.
+ferramentas:
+  titulo: Tools and data
+  itens:
+    - { t: Porto Alegre Dengue Portal, d: "Research prototype that brings together case forecasts, four-week alerts and maps by area of the city.", l: "https://vinigm.github.io/painel-dengue-poa/portal/", lt: Open the portal, l2: "https://github.com/vinigm/painel-dengue-poa/", lt2: Code on GitHub }
+    - { t: Aedes Detector Lab, d: "App that identifies Aedes aegypti by sound, intended for laboratory use. Registered with Brazil's INPI as BR512024000359-2 on 7 February 2024, with FAPERGS support." }
+    - { t: MosqMon, d: "Distributed system that records audio in uncontrolled places, such as homes and universities, to build more realistic training sets.", l: "https://doi.org/10.5753/errc.2024.4713", lt: Read the paper }
+    - { t: Mosquito recordings, d: "Wingbeat audio dataset captured with smartphones and released with the 2024 paper under a CC BY 4.0 licence.", l: "https://www.inf.ufrgs.br/aedes-vigilance/", lt: Get the dataset }
+trajetoria:
+  titulo: From a classifier to a surveillance system
+  anos:
+    - { a: 2021, i: ["First paper on detecting Aedes aegypti with convolutional networks", "Aedes Detector app presented at SIEPE"] }
+    - { a: 2023, i: ["Master's dissertation on acoustic identification with smartphones", "Undergraduate thesis on attracting the mosquito with sound"] }
+    - { a: 2024, i: ["Paper and dataset of smartphone recordings", "Aedes Detector Lab registered with INPI", "MosqMon, for distributed audio capture"] }
+    - { a: 2025, i: ["Comparison of five machine learning architectures"] }
+    - { a: 2026, i: ["IA-SAVA begins, with FAPERGS support", "Emulated sensor network for acoustic monitoring", "The app is widely covered in the press"] }
+publicacoes: { titulo: Publications, pre: Open version }
+formacao: { titulo: Training, orientacao: Supervision, ver: See the work }
+noticias: { titulo: In the press, videos: Videos, artigos: Articles (in Portuguese) }
+equipe: { titulo: Team, integrantes: IA-SAVA members, colaboradores: "Authors, students and collaborators" }
+meses: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+rodape: { fin: IA-SAVA funding, fint: "Rio Grande do Sul State Research Foundation (FAPERGS), PqG 2025 call, grant 25/2551-0002826-4.", inst: Institutions, instt: "Federal University of Rio Grande do Sul (UFRGS) and Federal University of Pampa (UNIPAMPA)." , nome: "Artificial intelligence for the surveillance of arboviruses and Aedes aegypti." }

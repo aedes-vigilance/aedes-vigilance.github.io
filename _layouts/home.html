@@ -1,0 +1,107 @@
+{%- assign l = page.lang -%}{%- assign x = site.data.textos[l] -%}{%- assign r = page.raiz -%}
+<!DOCTYPE html>
+<html lang="{{ x.html }}">
+<head>
+<meta charset="utf-8">
+<title>{{ x.titulo_pagina }}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ x.descricao }}">
+<meta property="og:title" content="{{ x.titulo_pagina }}">
+<meta property="og:description" content="{{ x.descricao }}">
+{%- if site.url != "" %}
+<meta property="og:image" content="{{ site.url }}/assets/espectrograma.png">
+{%- endif %}
+<link rel="alternate" hreflang="pt-BR" href="{{ r }}index.html">
+<link rel="alternate" hreflang="en" href="{{ r }}en/index.html">
+<link rel="icon" href="{{ r }}assets/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="{{ r }}assets/estilo.css">
+</head>
+<body>
+<a class="pular" href="#projeto">{{ x.pular }}</a>
+<header class="topo band">
+  <a class="marca" href="#inicio">Aedes Vigilance</a>
+  <nav aria-label="Menu">{% for m in x.menu %}<a href="#{{ m[0] }}">{{ m[1] }}</a>{% endfor %}</nav>
+  <div class="idioma">
+    <a href="{{ r }}index.html" lang="pt-BR" aria-label="Português"{% if l == 'pt' %} aria-current="page"{% endif %}>PT</a>
+    <a href="{{ r }}en/index.html" lang="en" aria-label="English"{% if l == 'en' %} aria-current="page"{% endif %}>EN</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-texto">
+    <h1>{{ x.hero.titulo }}</h1>
+    <p>{{ x.hero.texto }}</p>
+    <div class="botoes"><a class="botao" href="#projeto">{{ x.hero.b1 }}</a><a class="botao claro" href="#publicacoes">{{ x.hero.b2 }}</a></div>
+  </div>
+  <figure>
+    <img src="{{ r }}assets/espectrograma.png" width="1200" height="900" alt="{{ x.hero.figura }}">
+    <img class="mosquito" src="{{ r }}assets/mosquito.svg" width="640" height="520" alt="">
+    <figcaption>{{ x.hero.legenda }}</figcaption>
+  </figure>
+</section>
+
+<section class="band" id="projeto">
+  <div class="intro"><h2>{{ x.projeto.titulo }}</h2><p>{{ x.projeto.texto }}</p></div>
+  <div class="frentes">{% for f in x.projeto.frentes %}<div><h3>{{ f.t }}</h3><p>{{ f.d }}</p></div>{% endfor %}</div>
+  <p class="objetivo">{{ x.projeto.objetivo }}</p>
+  <details><summary>{{ x.projeto.completo }}</summary>{% for p in x.projeto.descricao %}<p>{{ p }}</p>{% endfor %}</details>
+</section>
+
+<section class="band rosa" id="resultados">
+  <div class="intro"><h2>{{ x.resultados.titulo }}</h2><p>{{ x.resultados.texto }}</p></div>
+  <div class="numeros">{% for n in x.resultados.itens %}<div><strong>{{ n.n }}</strong><p>{{ n.t }}</p><a href="https://doi.org/{{ n.doi }}">{{ n.f }}</a></div>{% endfor %}</div>
+  <p class="nota">{{ x.resultados.nota }}</p>
+</section>
+
+<section class="band" id="ferramentas">
+  <h2>{{ x.ferramentas.titulo }}</h2>
+  <div class="pares">{% for f in x.ferramentas.itens %}<div><h3>{{ f.t }}</h3><p>{{ f.d }}</p>{% if f.l %}<p class="links"><a href="{{ f.l }}">{{ f.lt }}</a>{% if f.l2 %}<a href="{{ f.l2 }}">{{ f.lt2 }}</a>{% endif %}</p>{% endif %}</div>{% endfor %}</div>
+</section>
+
+<section class="band escuro" id="trajetoria">
+  <h2>{{ x.trajetoria.titulo }}</h2>
+  <ol class="anos">{% for a in x.trajetoria.anos %}<li><strong>{{ a.a }}</strong><ul>{% for i in a.i %}<li>{{ i }}</li>{% endfor %}</ul></li>{% endfor %}</ol>
+</section>
+
+<section class="band" id="publicacoes">
+  <h2>{{ x.publicacoes.titulo }}</h2>
+  <ul class="lista">{% for p in site.data.publicacoes %}<li><span class="quando">{{ p.ano }}</span><div>
+    <h3>{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.titulo }}</a>{% else %}{{ p.titulo }}{% endif %}</h3>
+    <p>{{ p.autores }}</p><p class="fraco">{{ p.veiculo }}</p>{% if p.pdf %}<p class="links"><a href="{{ p.pdf }}">{{ x.publicacoes.pre }}</a></p>{% endif %}</div></li>{% endfor %}</ul>
+</section>
+
+<section class="band rosa" id="formacao">
+  <h2>{{ x.formacao.titulo }}</h2>
+  <ul class="lista">{% for f in site.data.formacao %}<li><span class="quando">{{ f.tipo[l] }}</span><div>
+    <h3>{% if f.link %}<a href="{{ f.link }}">{{ f.titulo }}</a>{% else %}{{ f.titulo }}{% endif %}</h3>
+    <p>{{ f.autor }}</p><p class="fraco">{{ f.onde[l] }}{% if f.orientacao %}. {{ x.formacao.orientacao }}: {{ f.orientacao }}{% endif %}</p></div></li>{% endfor %}</ul>
+</section>
+
+<section class="band" id="noticias">
+  <h2>{{ x.noticias.titulo }}</h2>
+  <h3 class="sub">{{ x.noticias.videos }}</h3>
+  <div class="videos">{% for v in site.data.videos %}<a href="{{ v.link }}"><span>{{ v.veiculo }}</span>{{ v.titulo[l] }}</a>{% endfor %}</div>
+  <h3 class="sub">{{ x.noticias.artigos }}</h3>
+  <ul class="imprensa">{% for n in site.data.noticias %}{% assign m = n.mes | minus: 1 %}<li><span>{% if n.dia %}{{ n.dia }} {% endif %}{{ x.meses[m] }} {{ n.ano }}</span><div><strong>{{ n.veiculo }}</strong> <span lang="pt-BR">{% if n.link %}<a href="{{ n.link }}">{{ n.titulo }}</a>{% else %}{{ n.titulo }}{% endif %}</span></div></li>{% endfor %}</ul>
+</section>
+
+{%- assign membros = site.data.equipe | where: "grupo", "integrante" -%}
+{%- assign outros = site.data.equipe | where: "grupo", "colaborador" %}
+<section class="band rosa" id="equipe">
+  <h2>{{ x.equipe.titulo }}</h2>
+  <h3 class="sub">{{ x.equipe.integrantes }}</h3>
+  <ul class="pessoas grandes">{% for p in membros %}<li><strong>{% if p.link %}<a href="{{ p.link }}">{{ p.nome }}</a>{% else %}{{ p.nome }}{% endif %}</strong><span>{{ p.instituicao }}{% if p.papel %}{% if p.instituicao %}, {% endif %}{{ p.papel[l] }}{% endif %}</span></li>{% endfor %}</ul>
+  <h3 class="sub">{{ x.equipe.colaboradores }}</h3>
+  <ul class="pessoas">{% for p in outros %}<li><strong>{% if p.link %}<a href="{{ p.link }}">{{ p.nome }}</a>{% else %}{{ p.nome }}{% endif %}</strong><span>{{ p.instituicao }}{% if p.papel %}{% if p.instituicao %}, {% endif %}{{ p.papel[l] }}{% endif %}</span></li>{% endfor %}</ul>
+</section>
+</main>
+
+<footer class="band escuro">
+  <div><strong class="marca">Aedes Vigilance</strong><p>{{ x.rodape.nome }}</p></div>
+  <div><h3>{{ x.rodape.fin }}</h3><p>{{ x.rodape.fint }}</p></div>
+  <div><h3>{{ x.rodape.inst }}</h3><p>{{ x.rodape.instt }}</p></div>
+</footer>
+</body>
+</html>

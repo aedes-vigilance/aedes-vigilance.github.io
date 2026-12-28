@@ -1,0 +1,57 @@
+html: pt-BR
+titulo_pagina: "Aedes Vigilance: inteligência artificial para vigilância de arboviroses"
+descricao: Iniciativa de pesquisa da UFRGS e da UNIPAMPA que usa inteligência artificial para prever surtos de dengue, zika e chikungunya, apoiar o diagnóstico e identificar o Aedes aegypti pelo som.
+pular: Pular para o conteúdo
+menu: { projeto: Projeto, resultados: Resultados, ferramentas: Ferramentas, trajetoria: Trajetória, publicacoes: Publicações, formacao: Formação, noticias: Notícias, equipe: Equipe }
+hero:
+  titulo: Inteligência artificial para antecipar a dengue, a zika e a chikungunya
+  texto: O Aedes Vigilance começou ensinando redes neurais a reconhecer o mosquito Aedes aegypti pelo som das asas. Hoje, com o projeto IA-SAVA, também trabalha para prever surtos e apoiar o diagnóstico precoce.
+  b1: Conhecer o projeto atual
+  b2: Ver publicações
+  figura: Ilustração de um Aedes aegypti sobre o espectrograma do seu zumbido
+  legenda: "Ilustração: o som das asas vira uma imagem que a rede neural aprende a reconhecer."
+projeto:
+  titulo: "IA-SAVA, o projeto atual"
+  texto: Iniciado em 2026, o IA-SAVA amplia o Aedes Vigilance em três frentes. As arboviroses afetam milhões de pessoas por ano. Prever surtos é difícil porque clima, ambiente, demografia e comportamento interagem, e os dados estão espalhados em bases diferentes. O projeto testa a hipótese de que integrar essas fontes com técnicas modernas de IA permite avaliar o risco com mais precisão e agir antes.
+  frentes:
+    - { t: Prever surtos, d: "Dados climáticos, demográficos, de mobilidade e epidemiológicos alimentam modelos como as redes neurais em grafos (GNNs), que representam como a doença se espalha no espaço e no tempo." }
+    - { t: Antecipar casos graves, d: "A análise de dados clínicos busca melhorar o diagnóstico precoce e o prognóstico, identificando pacientes com maior risco de evolução grave." }
+    - { t: Ouvir o mosquito, d: "Redes neurais profundas analisam áudio para identificar o Aedes aegypti automaticamente e ampliar o monitoramento do vetor." }
+  objetivo: O objetivo final é um sistema integrado que combine os modelos preditivos com visualização interativa, para apoiar a vigilância epidemiológica e as decisões em saúde pública.
+  completo: Ler a descrição completa do IA-SAVA
+  descricao:
+    - As arboviroses, como dengue, zika e chikungunya, constituem um dos principais desafios à saúde pública em regiões tropicais, afetando milhões de pessoas a cada ano e gerando impactos sociais e econômicos expressivos. A previsão e o gerenciamento de surtos permanecem complexos devido à interação entre fatores climáticos, ambientais, demográficos e sociais, além da dificuldade de integração de bases de dados heterogêneas.
+    - O projeto IA-SAVA - Inteligência Artificial Aplicada a Soluções Avançadas para Vigilância de Arboviroses propõe o desenvolvimento de métodos de Inteligência Artificial (IA) para aprimorar a vigilância e a predição de arboviroses urbanas. Serão integradas diversas fontes de dados heterogêneos - climáticos, demográficos, de mobilidade e epidemiológicos - e aplicadas técnicas avançadas, como graph neural networks (GNNs), para modelar relações espaciais, temporais e estruturais complexas associadas à disseminação das doenças.
+    - Para além da vigilância e predição de surtos, o projeto investigará o potencial da IA na análise de dados clínicos para aprimorar a predição de diagnóstico precoce e prognóstico de casos individuais, identificando pacientes com maior risco de evolução grave. Além disso, o projeto incluirá o uso de redes neurais profundas para análise acústica e identificação automatizada do mosquito Aedes aegypti, ampliando a capacidade de monitoramento de vetores.
+    - O objetivo final é o desenvolvimento de um sistema integrado que combine modelos preditivos de alta precisão (geotemporal de surtos e clínico individual) com ferramentas de visualização interativa, de modo a apoiar a vigilância epidemiológica e subsidiar decisões estratégicas em saúde pública. A hipótese central é que a integração de múltiplas fontes de dados em um pipeline robusto, aliada ao potencial de técnicas modernas de IA, permitirá uma análise mais abrangente e acurada do risco, resultando em intervenções mais oportunas e eficazes.
+    - Com base em evidências de sucesso da IA na predição de surtos e outras doenças infecciosas, o IA-SAVA busca contribuir para a transformação do monitoramento e controle das arboviroses, oferecendo ferramentas preditivas capazes de salvar vidas, reduzir custos e aumentar a eficiência das políticas públicas de saúde.
+resultados:
+  titulo: O que já sabemos sobre ouvir o mosquito
+  texto: A detecção acústica é a frente com mais resultados publicados. Cada estudo usou dados e condições próprios, por isso os números abaixo não se comparam entre si.
+  itens:
+    - { n: "96,82%", t: "de sensibilidade: proporção das gravações de Aedes aegypti que o comitê de redes detectou, ao custo de mais alarmes falsos", f: "Fernandes et al., 2021", doi: 10.1016/j.compbiomed.2020.104152 }
+    - { n: "320 ms", t: "em média para classificar um áudio no próprio celular, em dois aparelhos Android", f: "Paim et al., 2024", doi: 10.1016/j.bspc.2024.106342 }
+    - { n: "> 88%", t: "de acurácia e F1 nas cinco arquiteturas comparadas, com destaque para as mais simples", f: "Paim et al., 2025", doi: 10.5753/semish.2025.6555 }
+    - { n: "42 ms", t: "de latência com MQTT e 50 sensores em rede emulada, contra 188 ms do CoAP e 220 ms do HTTP", f: "Rodrigues e Mansilha, 2026", doi: 10.5753/errc.2026.36483 }
+  nota: O protótipo para celular foi testado em laboratório, com os mosquitos em uma gaiola e o aparelho próximo a ela. O uso em ambientes reais ainda precisa ser avaliado.
+ferramentas:
+  titulo: Ferramentas e dados
+  itens:
+    - { t: Portal Dengue Porto Alegre, d: "Protótipo de pesquisa que reúne previsão de casos, alertas de quatro semanas e mapas por região da cidade.", l: "https://vinigm.github.io/painel-dengue-poa/portal/", lt: Abrir o portal, l2: "https://github.com/vinigm/painel-dengue-poa/", lt2: Código no GitHub }
+    - { t: Aedes Detector Lab, d: "Aplicativo que identifica o Aedes aegypti pelo som, voltado para uso em laboratório. Registro no INPI BR512024000359-2, de 7 de fevereiro de 2024, com apoio da FAPERGS." }
+    - { t: MosqMon, d: "Sistema distribuído que grava áudio em ambientes não controlados, como casas e universidades, para formar bases de treinamento mais realistas.", l: "https://doi.org/10.5753/errc.2024.4713", lt: Ler o artigo }
+    - { t: Gravações de mosquitos, d: "Base de áudios do bater de asas, captados com smartphones e publicados com o artigo de 2024 sob licença CC BY 4.0.", l: "https://www.inf.ufrgs.br/aedes-vigilance/", lt: Acessar a base }
+trajetoria:
+  titulo: De um classificador a um sistema de vigilância
+  anos:
+    - { a: 2021, i: ["Primeiro artigo sobre detecção do Aedes aegypti com redes convolucionais", "App Aedes Detector apresentado no SIEPE"] }
+    - { a: 2023, i: ["Dissertação sobre identificação acústica com smartphones", "Trabalho de graduação sobre atrair o mosquito com som"] }
+    - { a: 2024, i: ["Artigo e base de gravações com smartphones", "Registro do Aedes Detector Lab no INPI", "MosqMon, para captura distribuída de áudio"] }
+    - { a: 2025, i: ["Comparação de cinco arquiteturas de aprendizado de máquina"] }
+    - { a: 2026, i: ["Início do IA-SAVA, com apoio da FAPERGS", "Rede de sensores emulada para monitoramento acústico", "Aplicativo ganha destaque na imprensa"] }
+publicacoes: { titulo: Publicações, pre: Versão aberta }
+formacao: { titulo: Formação de pessoas, orientacao: Orientação, ver: Ver o trabalho }
+noticias: { titulo: Na imprensa, videos: Vídeos, artigos: Reportagens }
+equipe: { titulo: Equipe, integrantes: Integrantes do IA-SAVA, colaboradores: "Autores, estudantes e colaboradores" }
+meses: [jan, fev, mar, abr, mai, jun, jul, ago, set, out, nov, dez]
+rodape: { fin: Financiamento do IA-SAVA, fint: "Fundação de Amparo à Pesquisa do Estado do Rio Grande do Sul (FAPERGS), edital PqG 2025, processo 25/2551-0002826-4.", inst: Instituições, instt: "Universidade Federal do Rio Grande do Sul (UFRGS) e Universidade Federal do Pampa (UNIPAMPA)." , nome: "Inteligência artificial para vigilância de arboviroses e do Aedes aegypti." }

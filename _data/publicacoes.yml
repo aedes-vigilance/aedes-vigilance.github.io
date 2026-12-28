@@ -1,0 +1,36 @@
+# Mais recentes primeiro. doi, pdf e paginas são opcionais.
+- ano: 2026
+  titulo: Emulação de uma WSN WiFi para Monitoramento Acústico de Mosquitos
+  autores: Yang da Fontoura Rodrigues, Rodrigo Brandão Mansilha
+  veiculo: Anais da XXIII Escola Regional de Redes de Computadores (ERRC 2026), SBC
+  doi: 10.5753/errc.2026.36483
+- ano: 2025
+  titulo: "Acoustic Identification of Aedes aegypti: Experimental Assessment of Different Machine Learning Techniques"
+  autores: Kayuã Oleques Paim, Thaís Marcelle Dihl da Silva, Jaqueline Dilly, Anderson Rocha Tavares, Marielton dos Passos Cunha, Onilda Santos da Silva, Mariana Recamonde-Mendoza, Rodrigo Brandão Mansilha, Weverton Cordeiro
+  veiculo: Anais do LII Seminário Integrado de Software e Hardware (SEMISH 2025), SBC, p. 1–12
+  doi: 10.5753/semish.2025.6555
+- ano: 2024
+  titulo: Acoustic identification of Ae. aegypti mosquitoes using smartphone apps and residual convolutional neural networks
+  autores: Kayuã Oleques Paim, Ricardo Rohweder, Mariana Recamonde-Mendoza, Rodrigo Brandão Mansilha, Weverton Cordeiro
+  veiculo: Biomedical Signal Processing and Control, v. 95, 106342
+  doi: 10.1016/j.bspc.2024.106342
+  pdf: https://arxiv.org/abs/2306.10091
+- ano: 2024
+  titulo: "MosqMon: um sistema distribuído para captura de faixas de áudio para treinamento de RNAs detectoras de mosquito Ae. aegypti"
+  autores: Yang da Fontoura Rodrigues, Rafael Nogueira Rodrigues, Kayuã Oleques Paim, Diego Kreutz, Weverton Cordeiro, Rodrigo Brandão Mansilha
+  veiculo: Anais da XXI Escola Regional de Redes de Computadores (ERRC 2024), SBC, p. 84–89
+  doi: 10.5753/errc.2024.4713
+- ano: 2024
+  titulo: Uma Arquitetura de Captura de Áudio Voltado para Identificação de Mosquitos Aedes Aegypti
+  autores: Yang da Fontoura Rodrigues, Rodrigo Brandão Mansilha
+  veiculo: "Anais do 16º Salão de Inovação, Ensino, Pesquisa e Extensão: Pesquisa, v. 2, São Borja"
+- ano: 2021
+  titulo: Detecting Aedes aegypti mosquitoes through audio classification with convolutional neural networks
+  autores: Marcelo Schreiber Fernandes, Weverton Cordeiro, Mariana Recamonde-Mendoza
+  veiculo: Computers in Biology and Medicine, v. 129, 104152
+  doi: 10.1016/j.compbiomed.2020.104152
+  pdf: https://arxiv.org/abs/2008.09024
+- ano: 2021
+  titulo: App Aedes Detector
+  autores: Kayuã Oleques Paim, Rodrigo Brandão Mansilha, Mariana Recamonde-Mendoza, Weverton Cordeiro
+  veiculo: Anais do Salão Internacional de Ensino, Pesquisa e Extensão (SIEPE 2021), Bagé

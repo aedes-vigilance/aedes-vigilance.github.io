@@ -1,0 +1,24 @@
+- tipo: { pt: Mestrado, en: Master's }
+  autor: Kayuã Oleques Paim
+  titulo: Acoustic Identification of Ae. aegypti Mosquitoes using Smartphone Apps and Residual Convolutional Neural Networks
+  onde: { pt: "Engenharia de Software, UNIPAMPA, 2023", en: "Software Engineering, UNIPAMPA, 2023" }
+  orientacao: Rodrigo Brandão Mansilha, Weverton Cordeiro
+  link: https://arxiv.org/abs/2306.10091
+- tipo: { pt: Graduação, en: Undergraduate thesis }
+  autor: Yang da Fontoura Rodrigues
+  titulo: Emulação de um sistema distribuído IoT para monitoramento acústico de mosquitos
+  onde: { pt: "Ciência da Computação, UNIPAMPA, 2026", en: "Computer Science, UNIPAMPA, 2026" }
+  orientacao: Rodrigo Brandão Mansilha
+- tipo: { pt: Graduação, en: Undergraduate thesis }
+  autor: Andrea Leonice Pereira dos Santos
+  titulo: Atraindo Aedes aegypti com smartphones através de sua frequência sonora
+  onde: { pt: "Engenharia de Computação, UFRGS, 2023", en: "Computer Engineering, UFRGS, 2023" }
+  orientacao: Weverton Cordeiro
+- tipo: { pt: Iniciação científica, en: Undergraduate research }
+  autor: Yang da Fontoura Rodrigues
+  titulo: "Avaliação Comparativa de Arquiteturas de Monitoramento de Mosquitos: Uma Abordagem Simulada"
+  onde: { pt: "Ciência da Computação, UNIPAMPA, CNPq, 2026", en: "Computer Science, UNIPAMPA, CNPq, 2026" }
+- tipo: { pt: Iniciação científica, en: Undergraduate research }
+  autor: Yang da Fontoura Rodrigues
+  titulo: Sistema Distribuído para Monitoramento de Mosquitos Aedes Aegypti
+  onde: { pt: "Ciência da Computação, UNIPAMPA, CNPq, 2023–2024", en: "Computer Science, UNIPAMPA, CNPq, 2023–2024" }

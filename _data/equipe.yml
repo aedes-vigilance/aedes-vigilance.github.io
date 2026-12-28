@@ -1,0 +1,98 @@
+# Para adicionar alguém, copie um bloco, cole no fim e troque os dados.
+#
+# nome:        obrigatório
+# instituicao: opcional
+# grupo:       integrante (membro do projeto IA-SAVA) ou colaborador (autores e estudantes)
+# papel:       opcional, em português (pt) e inglês (en)
+# link:        opcional, página pessoal, Lattes ou ORCID
+
+- nome: Mariana Recamonde Mendoza
+  instituicao: UFRGS
+  grupo: integrante
+  papel: { pt: Coordenadora, en: Principal investigator }
+
+- nome: Weverton Cordeiro
+  instituicao: UFRGS
+  grupo: integrante
+
+- nome: Rodrigo Brandão Mansilha
+  instituicao: UNIPAMPA
+  grupo: integrante
+
+- nome: Onilda Santos da Silva
+  instituicao: UFRGS
+  grupo: integrante
+
+- nome: João Luiz Dihl Comba
+  instituicao: UFRGS
+  grupo: integrante
+
+- nome: Carla Maria Dal Sasso Freitas
+  instituicao: UFRGS
+  grupo: integrante
+
+- nome: Jaqueline Dilly
+  instituicao: UFRGS
+  grupo: integrante
+
+- nome: Kayuã Oleques Paim
+  instituicao: UFRGS
+  grupo: colaborador
+  papel: { pt: "Mestre pela UNIPAMPA, 2023", en: "Master's from UNIPAMPA, 2023" }
+
+- nome: Yang da Fontoura Rodrigues
+  instituicao: UNIPAMPA
+  grupo: colaborador
+  papel: { pt: Graduação e iniciação científica, en: Undergraduate researcher }
+
+- nome: Andrea Leonice Pereira dos Santos
+  instituicao: UFRGS
+  grupo: colaborador
+  papel: { pt: "Trabalho de graduação, 2023", en: "Undergraduate thesis, 2023" }
+
+- nome: Marcelo Schreiber Fernandes
+  instituicao: UFRGS
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Ricardo Rohweder
+  instituicao: UFRGS
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Thaís Marcelle Dihl da Silva
+  instituicao: UFRGS
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Anderson Rocha Tavares
+  instituicao: UFRGS
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Marielton dos Passos Cunha
+  instituicao: UNICAMP
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Rafael Nogueira Rodrigues
+  instituicao: UNIPAMPA
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Diego Kreutz
+  instituicao: UNIPAMPA
+  grupo: colaborador
+  papel: { pt: Coautoria, en: Co-author }
+
+- nome: Vinícius Guerra de Mello
+  grupo: colaborador
+  papel: { pt: Painel da dengue, en: Dengue dashboard }
+
+- nome: Silmara Barnabé
+  grupo: colaborador
+  papel: { pt: Painel da dengue, en: Dengue dashboard }
+
+- nome: Guilherme Malta
+  grupo: colaborador
+  papel: { pt: Painel da dengue, en: Dengue dashboard }
